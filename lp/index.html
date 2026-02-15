@@ -68,6 +68,12 @@
             color: #ffffff !important;
         }
 
+        /* AJUSTE: ZOOM NA IMAGEM DO SITE OFICIAL */
+        .icon-zoom {
+            transform: scale(1.4);
+            transform-origin: center;
+        }
+
         /* CORREÇÃO: NEON AZUL TAMBÉM NO MODAL (JANELA DE EBOOKS) */
         .modal-content {
             border: 1px solid #00f3ff !important;
@@ -96,11 +102,6 @@
             <p class="role">Soluções & Produtos Digitais</p>
 
             <div class="social-icons-header">
-                <!-- 1. SITE -->
-                <a href="https://egemporiodigital.com.br" target="_blank">
-                    <i class="ph ph-globe"></i>
-                </a>
-
                 <!-- 2. WHATSAPP -->
                 <a href="https://wa.me/5511916053292?text=Ol%C3%A1!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank">
                     <i class="ph ph-whatsapp-logo"></i>
@@ -121,8 +122,30 @@
         <!-- SEÇÃO DE LINKS -->
         <section class="links-section">
             
-            <!-- CARD 1: KAIRÓS (Com classe "large" para zoom suave) -->
-            <a href="https://kairos-agenda-inteligente.vercel.app/" class="card fade-in delay-1" target="_blank">
+            <!-- 1. CRIAÇÃO DE SITES -->
+            <a href="https://wa.me/5511916053292?text=Ol%C3%A1!%20Tenho%20interesse%20em%20fazer%20um%20Site%20Profissional." class="card fade-in delay-1" target="_blank">
+                <div class="card-icon"><i class="ph ph-laptop"></i></div>
+                <div class="card-content">
+                    <h3>Criação de Sites e Páginas</h3>
+                    <p>Solicite seu orçamento agora</p>
+                </div>
+                <div class="card-arrow"><i class="ph ph-whatsapp-logo"></i></div>
+            </a>
+
+            <!-- 2. SITE OFICIAL -->
+            <a href="https://egemporiodigital.com.br" class="card fade-in delay-2" target="_blank">
+                <div class="card-icon-img">
+                    <img src="site-icon.png" alt="Icone Site Oficial" class="icon-zoom">
+                </div>
+                <div class="card-content">
+                    <h3>Site Oficial</h3>
+                    <p>Explore nosso universo completo</p>
+                </div>
+                <div class="card-arrow"><i class="ph ph-caret-right"></i></div>
+            </a>
+
+            <!-- 3. KAIRÓS -->
+            <a href="https://kairos-agenda-inteligente.vercel.app/" class="card fade-in delay-3" target="_blank">
                 <div class="card-icon-img large">
                     <img src="kairos-logo.png" alt="Logo Kairós">
                 </div>
@@ -133,8 +156,18 @@
                 <div class="card-arrow"><i class="ph ph-caret-right"></i></div>
             </a>
 
-            <!-- CARD 2: FINANCE IA -->
-            <div class="card fade-in delay-2 disabled-card">
+            <!-- 4. EBOOKS -->
+            <button class="card fade-in delay-4" id="open-ebooks">
+                <div class="card-icon"><i class="ph ph-book-open-text"></i></div>
+                <div class="card-content">
+                    <h3>Ebooks Digitais</h3>
+                    <p>Acesse a biblioteca completa</p>
+                </div>
+                <div class="card-arrow"><i class="ph ph-caret-right"></i></div>
+            </button>
+
+            <!-- 5. FINANCE IA -->
+            <div class="card fade-in delay-5 disabled-card">
                 <div class="card-icon-img">
                     <img src="logo-app.png" alt="Logo Finance">
                 </div>
@@ -144,26 +177,6 @@
                 </div>
                 <div class="badge">Em Breve</div>
             </div>
-
-            <!-- CARD 3: CRIAÇÃO DE SITES -->
-            <a href="https://wa.me/5511916053292?text=Ol%C3%A1!%20Tenho%20interesse%20em%20fazer%20um%20Site%20Profissional." class="card fade-in delay-3" target="_blank">
-                <div class="card-icon"><i class="ph ph-laptop"></i></div>
-                <div class="card-content">
-                    <h3>Criação de Sites e Páginas</h3>
-                    <p>Solicite seu orçamento agora</p>
-                </div>
-                <div class="card-arrow"><i class="ph ph-whatsapp-logo"></i></div>
-            </a>
-
-            <!-- CARD 4: EBOOKS -->
-            <button class="card fade-in delay-4" id="open-ebooks">
-                <div class="card-icon"><i class="ph ph-book-open-text"></i></div>
-                <div class="card-content">
-                    <h3>Ebooks Digitais</h3>
-                    <p>Acesse a biblioteca completa</p>
-                </div>
-                <div class="card-arrow"><i class="ph ph-caret-right"></i></div>
-            </button>
 
         </section>
 
